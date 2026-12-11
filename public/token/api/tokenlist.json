@@ -1,0 +1,24 @@
+{
+  "name": "MrNothing",
+  "timestamp": "2026-12-11T17:25:00.000Z",
+  "version": {
+    "major": 1,
+    "minor": 0,
+    "patch": 1
+  },
+  "logoURI": "https://mrnothing.tech/token/assets/v2/logo-256.png",
+  "keywords": [
+    "defi",
+    "base"
+  ],
+  "tokens": [
+    {
+      "chainId": 8453,
+      "address": "0xbd4dbDC7Fbb67120299aA610E1f38db3B7ECab02",
+      "name": "MrNothing",
+      "symbol": "MRN",
+      "decimals": 18,
+      "logoURI": "https://mrnothing.tech/token/assets/v2/logo-256.png"
+    }
+  ]
+}

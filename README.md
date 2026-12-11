@@ -27,6 +27,22 @@ by the swarm · mrnothing.tech/token · base 8453
 
 Public project catalog: live vs prototype vs fork, with source links.
 
+## Listing campaign
+
+Identity and directory tracking live in this repo, not in a spreadsheet.
+
+| File | What it is |
+|---|---|
+| [submissions.csv](submissions.csv) | append-only ledger, one row per surface: SUBMITTED / LIVE / REJECTED / BLOCKED + reason |
+| [docs/listings/ALL.md](docs/listings/ALL.md) | verbatim copy for every surface, by field limit |
+| [dns/records.md](dns/records.md) | MX/SPF/DMARC, with the zone's real provider caveat |
+| [RUNBOOK-listings.md](RUNBOOK-listings.md) | the order, and what must not be repeated |
+| [scripts/verify-listings.mjs](scripts/verify-listings.mjs) | gate + LIVE-row verification, runs in CI on push |
+
+`node scripts/verify-listings.mjs` fails on a wrong address, a missing logo, a
+missing MX, or a dead live listing. Promote a row to LIVE only when that check
+passes against it.
+
 ## What is here
 
 See the tree and the commits. Where a feature is a prototype rather than working software, the README of the component says so and the issue tracker keeps it open.
