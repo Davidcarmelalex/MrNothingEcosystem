@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "verified_on": "2026-12-11",
+  "site": "https://mrnothing.tech/",
+  "projects": [
+    {
+      "title": "MrNothing OS",
+      "status": "In development",
+      "description": "Privacy-first Linux phone OS direction. Historical Android experiments are preserved, but no Linux handset boot is verified.",
+      "repository": "https://github.com/Davidcarmelalex/MrNothing-OS",
+      "public_url": null
+    },
+    {
+      "title": "MrNothing Studio",
+      "status": "Public source",
+      "description": "A builder for designing and configuring task-focused AI agents.",
+      "repository": "https://github.com/Davidcarmelalex/mrnothing-studio",
+      "public_url": null
+    },
+    {
+      "title": "MrNothing Voice",
+      "status": "Upstream fork",
+      "description": "Public Twring fork for voice interfaces to agents. Not evidence of a released MrNothing calling app.",
+      "repository": "https://github.com/Davidcarmelalex/MrNothing-Voice",
+      "public_url": null
+    },
+    {
+      "title": "MrNothing Shield",
+      "status": "Public source",
+      "description": "Defensive Android privacy and security auditing.",
+      "repository": "https://github.com/Davidcarmelalex/mrnothing-shield",
+      "public_url": null
+    },
+    {
+      "title": "NothingOS",
+      "status": "Public source",
+      "description": "Wearable companion and device-management project. Separate from the Linux phone OS.",
+      "repository": "https://github.com/Davidcarmelalex/nothingos",
+      "public_url": null
+    },
+    {
+      "title": "AIKA",
+      "status": "Public source",
+      "description": "Conversational assistant project with messaging and voice adapters.",
+      "repository": "https://github.com/Davidcarmelalex/aika",
+      "public_url": null
+    },
+    {
+      "title": "FCRI",
+      "status": "Public website",
+      "description": "Fusion Civilization Research Institute, the research arm of the ecosystem.",
+      "repository": "https://github.com/Davidcarmelalex/fcri",
+      "public_url": "https://fcri.science/"
+    },
+    {
+      "title": "FAASI Core",
+      "status": "Research code",
+      "description": "Research code for evaluating autonomous-agent reliability.",
+      "repository": "https://github.com/Davidcarmelalex/fcri-faasi-core",
+      "public_url": null
+    },
+    {
+      "title": "VOID//SIGNAL",
+      "status": "Public source",
+      "description": "Code for an experimental AI-assisted news and media pipeline.",
+      "repository": "https://github.com/Davidcarmelalex/void-signal",
+      "public_url": null
+    },
+    {
+      "title": "FactLogic",
+      "status": "Public source",
+      "description": "An evidence-oriented fact-checking and claim evaluation project.",
+      "repository": "https://github.com/Davidcarmelalex/factlogic",
+      "public_url": null
+    },
+    {
+      "title": "Nexum Labs",
+      "status": "Public source",
+      "description": "An education project for AI-assisted, gamified learning.",
+      "repository": "https://github.com/Davidcarmelalex/nexum-labs",
+      "public_url": null
+    },
+    {
+      "title": "NRLinks",
+      "status": "Public demo",
+      "description": "Public sandbox for cross-border transfers. No live payments or remittance service; the deployed demo’s commit was not verified.",
+      "repository": "https://github.com/Davidcarmelalex/NRLink",
+      "public_url": "https://srv2229263.hstgr.cloud/"
+    },
+    {
+      "title": "MR//NOTHING",
+      "status": "Public source",
+      "description": "The main README documents a streetwear drop project, not the token or the Linux phone OS.",
+      "repository": "https://github.com/Davidcarmelalex/MrNothing",
+      "public_url": null
+    },
+    {
+      "title": "Nothing Hustle",
+      "status": "Public source",
+      "description": "Project for organizing and automating freelance workflows.",
+      "repository": "https://github.com/Davidcarmelalex/nothing-hustle",
+      "public_url": null
+    },
+    {
+      "title": "PartHive",
+      "status": "Public source",
+      "description": "A UAE automotive parts sourcing and matching project.",
+      "repository": "https://github.com/Davidcarmelalex/parthive",
+      "public_url": null
+    },
+    {
+      "title": "mSeal",
+      "status": "Public source",
+      "description": "A project for ephemeral messaging and privacy controls.",
+      "repository": "https://github.com/Davidcarmelalex/hermeslock",
+      "public_url": null
+    },
+    {
+      "title": "NothingBuilt",
+      "status": "Public source",
+      "description": "A platform project for independent artists, distribution and protecting their work.",
+      "repository": "https://github.com/Davidcarmelalex/nothingbuilt",
+      "public_url": null
+    },
+    {
+      "title": "VoltexBazar",
+      "status": "Public source",
+      "description": "An AI-agent marketplace project.",
+      "repository": "https://github.com/Davidcarmelalex/voltexbazar",
+      "public_url": null
+    },
+    {
+      "title": "GiftOS Core",
+      "status": "Public source",
+      "description": "Open infrastructure project for digital gift-card markets.",
+      "repository": "https://github.com/Davidcarmelalex/giftos-core",
+      "public_url": null
+    }
+  ]
+}
