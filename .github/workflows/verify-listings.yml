@@ -1,0 +1,38 @@
+name: verify-listings
+on:
+  push:
+    branches: ['**']
+    paths: ['submissions.csv', 'public/token/api/tokenlist.json', 'scripts/**', '.github/workflows/verify-listings.yml']
+  pull_request:
+    paths: ['submissions.csv', 'public/token/api/tokenlist.json']
+  workflow_dispatch:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      # Gate: logo + tokenlist canonical block + token page + every LIVE row.
+      # MX is the one known-red precondition until DNS records are added; flip
+      # MX_REQUIRED to true to make it hard-fail.
+      - name: Verify preconditions and live listings
+        env:
+          MX_REQUIRED: 'false'
+        run: node scripts/verify-listings.mjs
+
+      # Canonical block must be byte-identical to the constants in the script.
+      # The pair address is the only other address allowed to appear.
+      - name: Guard against value drift in the ledger
+        run: |
+          node -e '
+            const OK = ["0xbd4dbDC7Fbb67120299aA610E1f38db3B7ECab02","0x82579C6C747b743dD9e5e9d04241081BB348829C"];
+            const s = require("fs").readFileSync("submissions.csv","utf8");
+            const bad = s.split("\n").filter(l => l && !l.startsWith("surface"))
+              .filter(l => (/0x[0-9a-fA-F]{40}/g).test(l))
+              .filter(l => (l.match(/0x[0-9a-fA-F]{40}/g) || []).some(a => !OK.includes(a)));
+            if (bad.length) { console.error("wrong address:", bad); process.exit(1) }
+            console.log("ledger addresses consistent")'
