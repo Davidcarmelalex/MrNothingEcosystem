@@ -14,7 +14,9 @@ are done.
    mrnothinglabs@agentmail.to; profile block appears on approval (3–5 business
    days), then step 4.
 4  BaseScan name tag (after token info is live).
-5  Open both token-list PRs from a fork (uniswap-default-list, base-org).
+5  Token-list PRs: both pack targets (Uniswap/default-token-list, base-org/base-tokens)
+   are 404 as of 2026-12-11. Decide a replacement target first (see
+   docs/listings/ALL.md), do not open a PR against a dead repo.
 6  trustwallet PR #39117 — push the links/tags fix, then pay 500 TWT.
 7  GeckoTerminal — already LIVE, just confirm it still returns 200.
 8  Tier 2 batch with MEDIUM copy; expect rejections at current depth, record them.

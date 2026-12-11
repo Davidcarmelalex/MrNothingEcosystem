@@ -45,10 +45,30 @@ Verified source: BaseScan, Sourcify exact-match, Blockscout.
 Website: https://mrnothing.tech/token/
 Deployer: 0x29E0b423F975dFe598105b80b3cc7e20359E8826
 
-## uniswap-default-list — PR title
+## Token-list PRs — BOTH TARGETS ARE STALE (404 on 2026-12-11)
+
+`Uniswap/default-token-list` and `base-org/base-tokens` both return 404 on
+api.github.com *and* on `git clone`. Verified facts instead of guesses:
+`Uniswap/extended-token-list` exists but carries only
+mainnet/arbitrum/celo/optimism/polygon/mumbai/goerli/kovan/rinkeby/ropsten — no
+Base section; `Uniswap/tokenlists-org` is a static browsing site with no list
+JSON; `orgs/base-org/repos` returns exactly one public repo (`.github`).
+So both are BLOCKED pending an owner decision, not filed against a wrong repo.
+
+If the decision is extended-token-list, the entry shape is the existing
+`src/tokens/*.json` object — copy a local chain file's key order, add
+`"chainId": 8453`, and add a `base.json` plus its `test/` counterpart. Draft
+entry (field names only, values canonical):
+
+    { "chainId": 8453,
+      "address": "0xbd4dbDC7Fbb67120299aA610E1f38db3B7ECab02",
+      "name": "MrNothing", "symbol": "MRN", "decimals": 18,
+      "logoURI": "https://mrnothing.tech/token/assets/v2/logo-256.png" }
+
+## uniswap — PR title if retargeted
 Add MRN (MrNothing) on Base
 
-## uniswap-default-list — PR body
+## uniswap — PR body
 Adds MRN on Base mainnet.
 
 - Address: 0xbd4dbDC7Fbb67120299aA610E1f38db3B7ECab02
@@ -61,20 +81,23 @@ Adds MRN on Base mainnet.
 Fixed 100,000,000 supply, no owner function, no mint, no transfer fee.
 Early project, thin liquidity, no third-party audit.
 
-## base-org-tokens — PR title
-Add MRN (MrNothing) on Base
+## base-org — PR body (same, plus)
+Contract is ownerless and immutable; source verified on three explorers; token
+deployed 2026-12-11.
 
-## base-org-tokens — PR body
-Same as uniswap-default-list body, plus: contract is ownerless and immutable;
-source verified on three explorers; token deployed 2026-12-11.
+## trustwallet-39117 — SUBMITTED (fix pushed, fee NOT paid)
+Root cause of the two bot findings was the `type` field: with `"type": "ERC20"` the
+checker treats the token as Ethereum and demands an etherscan.io explorer URL.
+Every merged Base entry uses `"type": "BASE"`, which makes the BaseScan explorer
+correct. Fix pushed 2026-12-11 17:36Z:
 
-## trustwallet-39117 — PR comment (fee 500 TWT, flagged not paid)
-Fixed the two bot findings:
-- `links` now uses allowed keys only: whitepaper, github, source_code
-- `tags` added: ["defi"]
+- `links` restricted to allowed keys only: whitepaper, github, source_code
+- `tags`: ["defi"]
+- `type`: "BASE", `explorer`: the BaseScan token page
+- description aligned to canonical copy
 
-Decimals 18. Source verified exact-match on BaseScan, Sourcify and Blockscout.
-Fee to be paid on confirmation.
+Holders checked manually on BaseScan: **8,317** at 2026-12-11 17:36Z — posted to
+the PR. Bot now shows only the "holders not checked" note. 500 TWT not paid.
 
 ## geckoterminal — LIVE, already indexed
 Pair https://www.geckoterminal.com/base/pools/0x82579C6C747b743dD9e5e9d04241081BB348829C
