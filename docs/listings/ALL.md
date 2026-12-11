@@ -78,8 +78,11 @@ Fee to be paid on confirmation.
 
 ## geckoterminal — LIVE, already indexed
 Pair https://www.geckoterminal.com/base/pools/0x82579C6C747b743dD9e5e9d04241081BB348829C
-returns 200 with the address and symbol. No submission needed. If the page ever
-404s, submit the pair URL and request indexing.
+is indexed. The HTML page bot-walls datacenter IPs (403 from CI and often from
+curl), so the verifier asserts it through the public API instead:
+`https://api.geckoterminal.com/api/v2/networks/base/pools/<pair>` returns 200 with
+`base_token` = the contract and `dex` = uniswap-v2-base. A 403 on the page alone
+is a warning, not a failure. If the API ever 404s, the pair is gone — resubmit.
 
 ## dexscreener — note
 Same pair is indexed on DexScreener but the pool URL returns **403 to curl**

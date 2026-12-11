@@ -83,12 +83,27 @@ async function rows() {
   bad.forEach(r => ok(false, `BLOCKED row without reason: ${r.surface}`))
 
   for (const r of live) {
+    // An api_check is the authoritative assertion; the human page may bot-wall
+    // datacenter IPs, in which case a non-200 page is a warning, not a failure.
+    if (r.api_check) {
+      try {
+        const ar = await fetch(r.api_check, { headers: { 'user-agent': UA, accept: 'application/json' } })
+        ok(ar.status === 200, `${r.surface} api 200 (got ${ar.status})`)
+        const ab = (await ar.text()).toLowerCase()
+        ok(ab.includes(ADDR_LC), `${r.surface} api references token address`)
+        ok(ab.includes('mrn'), `${r.surface} api references MRN`)
+      } catch (e) { ok(false, `${r.surface} api unreachable: ${e.message}`) }
+    }
     try {
       const res = await fetch(r.url, { redirect: 'follow', headers: { 'user-agent': UA } })
-      ok(res.status === 200, `${r.surface} status 200 (got ${res.status})`)
-      const body = (await res.text()).toLowerCase()
-      ok(body.includes(ADDR_LC), `${r.surface} body contains address`)
-      ok(body.includes('mrn'), `${r.surface} body contains MRN`)
+      const body = res.ok ? (await res.text()).toLowerCase() : ''
+      if (r.api_check && !res.ok) {
+        console.log(`warn ${r.surface} page status ${res.status} (api_check carries the assertion)`)
+      } else {
+        ok(res.status === 200, `${r.surface} status 200 (got ${res.status})`)
+        ok(body.includes(ADDR_LC), `${r.surface} body contains address`)
+        ok(body.includes('mrn'), `${r.surface} body contains MRN`)
+      }
     } catch (e) { ok(false, `${r.surface} unreachable: ${e.message}`) }
   }
   console.log(`\n${live.length} live row(s) checked, ${rows.length} row(s) in ledger`)
