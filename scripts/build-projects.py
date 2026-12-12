@@ -13,9 +13,8 @@ new={
  'MrNothing Dispatches':('dispatches','Public writing','Build notes and contract documentation from MrNothing Labs.',org+'MrNothing-Dispatches',website+'/assets/journal/index.html'),
  'SoulEye':('souleye','Concept showcase','An accessibility concept exploring more independent navigation. A showcase is not a validated assistive device.',None,website+'/souleye/'),
 }
-ids={'MrNothing OS':'os','MrNothing Studio':'studio','MrNothing Voice':'voice','MrNothing Shield':'shield','NothingOS':'wearable','AIKA':'aika-assistant','FCRI':'fcri','FAASI Core':'faasi','VOID//SIGNAL':'void-signal','FactLogic':'factlogic','Nexum Labs':'nexum-labs','NRLinks':'nrlinks','MR//NOTHING':'streetwear','Nothing Hustle':'nothing-hustle','PartHive':'parthive','mSeal':'mseal','NothingBuilt':'nothingbuilt','VoltexBazar':'voltexbazar','GiftOS Core':'giftos','Aika Companion':'aika'}
+ids={'MrNothing OS':'os','MrNothing Studio':'studio','MrNothing Voice':'voice','MrNothing Shield':'shield','NothingOS':'wearable','AIKA':'aika-assistant','FCRI':'fcri','FAASI Core':'faasi','VOID//SIGNAL':'void-signal','FactLogic':'factlogic','Nexum Labs':'nexum-labs','NRLinks':'nrlinks','MR//NOTHING':'streetwear','Nothing Hustle':'nothing-hustle','PartHive':'parthive','mSeal':'mseal','NothingBuilt':'nothingbuilt','GiftOS Core':'giftos','Aika Companion':'aika'}
 sites={
- 'voltexbazar':('Free marketplace preview; paid rentals are not open','https://voltexbazar.davidalexcarmel.chatgpt.site/'),
  'os':('Earlier phone design concept','https://mrnothing-agent-phone.davidalexcarmel.chatgpt.site/'),
  'nrlinks':('Original remittance concept','https://nrlink-remittance.davidalexcarmel.chatgpt.site/'),
  'fcri':('Research overview','https://fcri-research-expansion.davidalexcarmel.chatgpt.site/'),
@@ -25,7 +24,7 @@ groups={
  'Agents & devices': 'aika aika-assistant os studio voice shield wearable',
  'Research & media': 'fcri faasi void-signal factlogic nexum-labs dispatches souleye',
  'Finance & Web3': 'mrn wallet nrlinks giftos',
- 'Apps & creative projects': 'connect streetwear nothing-hustle parthive mseal nothingbuilt voltexbazar',
+ 'Apps & creative projects': 'connect streetwear nothing-hustle parthive mseal nothingbuilt',
 }
 by_name={x['title']:x for x in data['projects']}
 for name,(slug,status,desc,repo,site) in new.items():

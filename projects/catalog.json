@@ -319,27 +319,6 @@
       "group": "Apps & creative projects"
     },
     {
-      "title": "VoltexBazar",
-      "status": "In development",
-      "description": "A plug-and-play marketplace for AI agents, built for people who do not code. The goal is to pick an agent, connect what it needs, then run it without building a workflow. The marketplace is not live yet.",
-      "repository": "https://github.com/Davidcarmelalex/voltexbazar",
-      "public_url": null,
-      "source_metadata": {
-        "full_name": "Davidcarmelalex/voltexbazar",
-        "default_branch": "main",
-        "license": "MIT",
-        "archived": false
-      },
-      "slug": "voltexbazar",
-      "project_url": "https://mrnothing.tech/projects/voltexbazar/",
-      "source_url": "https://mrnothing.tech/projects/voltexbazar/source/",
-      "chatgpt_site": {
-        "label": "Free marketplace preview; paid rentals are not open",
-        "url": "https://voltexbazar.davidalexcarmel.chatgpt.site/"
-      },
-      "group": "Apps & creative projects"
-    },
-    {
       "title": "GiftOS Core",
       "status": "Public source",
       "description": "Open infrastructure project for digital gift-card markets.",
