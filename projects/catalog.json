@@ -333,7 +333,10 @@
       "slug": "voltexbazar",
       "project_url": "https://mrnothing.tech/projects/voltexbazar/",
       "source_url": "https://mrnothing.tech/projects/voltexbazar/source/",
-      "chatgpt_site": null,
+      "chatgpt_site": {
+        "label": "Free marketplace preview; paid rentals are not open",
+        "url": "https://voltexbazar.davidalexcarmel.chatgpt.site/"
+      },
       "group": "Apps & creative projects"
     },
     {

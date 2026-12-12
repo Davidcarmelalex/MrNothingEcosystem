@@ -15,6 +15,7 @@ new={
 }
 ids={'MrNothing OS':'os','MrNothing Studio':'studio','MrNothing Voice':'voice','MrNothing Shield':'shield','NothingOS':'wearable','AIKA':'aika-assistant','FCRI':'fcri','FAASI Core':'faasi','VOID//SIGNAL':'void-signal','FactLogic':'factlogic','Nexum Labs':'nexum-labs','NRLinks':'nrlinks','MR//NOTHING':'streetwear','Nothing Hustle':'nothing-hustle','PartHive':'parthive','mSeal':'mseal','NothingBuilt':'nothingbuilt','VoltexBazar':'voltexbazar','GiftOS Core':'giftos','Aika Companion':'aika'}
 sites={
+ 'voltexbazar':('Free marketplace preview; paid rentals are not open','https://voltexbazar.davidalexcarmel.chatgpt.site/'),
  'os':('Earlier phone design concept','https://mrnothing-agent-phone.davidalexcarmel.chatgpt.site/'),
  'nrlinks':('Original remittance concept','https://nrlink-remittance.davidalexcarmel.chatgpt.site/'),
  'fcri':('Research overview','https://fcri-research-expansion.davidalexcarmel.chatgpt.site/'),
