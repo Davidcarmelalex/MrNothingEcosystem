@@ -320,8 +320,8 @@
     },
     {
       "title": "VoltexBazar",
-      "status": "Public source",
-      "description": "An AI-agent marketplace project.",
+      "status": "In development",
+      "description": "A plug-and-play marketplace for AI agents, built for people who do not code. The goal is to pick an agent, connect what it needs, then run it without building a workflow. The marketplace is not live yet.",
       "repository": "https://github.com/Davidcarmelalex/voltexbazar",
       "public_url": null,
       "source_metadata": {
