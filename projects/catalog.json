@@ -1,6 +1,6 @@
 {
-  "schema_version": 1,
-  "verified_on": "2026-12-11",
+  "schema_version": 2,
+  "verified_on": "2026-12-12",
   "site": "https://mrnothing.tech/",
   "projects": [
     {
@@ -8,140 +8,438 @@
       "status": "In development",
       "description": "Privacy-first Linux phone OS direction. Historical Android experiments are preserved, but no Linux handset boot is verified.",
       "repository": "https://github.com/Davidcarmelalex/MrNothing-OS",
-      "public_url": null
+      "public_url": null,
+      "source_metadata": {
+        "full_name": "Davidcarmelalex/MrNothing-OS",
+        "default_branch": "main",
+        "license": "MIT",
+        "archived": false
+      },
+      "slug": "os",
+      "project_url": "https://mrnothing.tech/projects/os/",
+      "source_url": "https://mrnothing.tech/projects/os/source/",
+      "chatgpt_site": {
+        "label": "Earlier phone design concept",
+        "url": "https://mrnothing-agent-phone.davidalexcarmel.chatgpt.site/"
+      },
+      "group": "Agents & devices"
     },
     {
       "title": "MrNothing Studio",
       "status": "Public source",
       "description": "A builder for designing and configuring task-focused AI agents.",
       "repository": "https://github.com/Davidcarmelalex/mrnothing-studio",
-      "public_url": null
+      "public_url": null,
+      "source_metadata": {
+        "full_name": "Davidcarmelalex/mrnothing-studio",
+        "default_branch": "main",
+        "license": "MIT",
+        "archived": false
+      },
+      "slug": "studio",
+      "project_url": "https://mrnothing.tech/projects/studio/",
+      "source_url": "https://mrnothing.tech/projects/studio/source/",
+      "chatgpt_site": null,
+      "group": "Agents & devices"
     },
     {
       "title": "MrNothing Voice",
       "status": "Upstream fork",
       "description": "Public Twring fork for voice interfaces to agents. Not evidence of a released MrNothing calling app.",
       "repository": "https://github.com/Davidcarmelalex/MrNothing-Voice",
-      "public_url": null
+      "public_url": null,
+      "source_metadata": {
+        "full_name": "Davidcarmelalex/MrNothing-Voice",
+        "default_branch": "main",
+        "license": "MIT",
+        "archived": false
+      },
+      "slug": "voice",
+      "project_url": "https://mrnothing.tech/projects/voice/",
+      "source_url": "https://mrnothing.tech/projects/voice/source/",
+      "chatgpt_site": null,
+      "group": "Agents & devices"
     },
     {
       "title": "MrNothing Shield",
       "status": "Public source",
       "description": "Defensive Android privacy and security auditing.",
       "repository": "https://github.com/Davidcarmelalex/mrnothing-shield",
-      "public_url": null
+      "public_url": null,
+      "source_metadata": {
+        "full_name": "Davidcarmelalex/mrnothing-shield",
+        "default_branch": "main",
+        "license": "MIT",
+        "archived": false
+      },
+      "slug": "shield",
+      "project_url": "https://mrnothing.tech/projects/shield/",
+      "source_url": "https://mrnothing.tech/projects/shield/source/",
+      "chatgpt_site": null,
+      "group": "Agents & devices"
     },
     {
       "title": "NothingOS",
       "status": "Public source",
       "description": "Wearable companion and device-management project. Separate from the Linux phone OS.",
       "repository": "https://github.com/Davidcarmelalex/nothingos",
-      "public_url": null
+      "public_url": null,
+      "source_metadata": {
+        "full_name": "Davidcarmelalex/nothingos",
+        "default_branch": "main",
+        "license": "MIT",
+        "archived": false
+      },
+      "slug": "wearable",
+      "project_url": "https://mrnothing.tech/projects/wearable/",
+      "source_url": "https://mrnothing.tech/projects/wearable/source/",
+      "chatgpt_site": null,
+      "group": "Agents & devices"
     },
     {
       "title": "AIKA",
       "status": "Public source",
       "description": "Conversational assistant project with messaging and voice adapters.",
       "repository": "https://github.com/Davidcarmelalex/aika",
-      "public_url": null
+      "public_url": null,
+      "source_metadata": {
+        "full_name": "Davidcarmelalex/aika",
+        "default_branch": "main",
+        "license": "MIT",
+        "archived": false
+      },
+      "slug": "aika-assistant",
+      "project_url": "https://mrnothing.tech/projects/aika-assistant/",
+      "source_url": "https://mrnothing.tech/projects/aika-assistant/source/",
+      "chatgpt_site": null,
+      "group": "Agents & devices"
     },
     {
       "title": "FCRI",
       "status": "Public website",
       "description": "Fusion Civilization Research Institute, the research arm of the ecosystem.",
       "repository": "https://github.com/Davidcarmelalex/fcri",
-      "public_url": "https://fcri.science/"
+      "public_url": "https://mrnothing.tech/fcri/",
+      "source_metadata": {
+        "full_name": "Davidcarmelalex/fcri",
+        "default_branch": "main",
+        "license": "MIT",
+        "archived": false
+      },
+      "slug": "fcri",
+      "project_url": "https://mrnothing.tech/projects/fcri/",
+      "source_url": "https://mrnothing.tech/projects/fcri/source/",
+      "chatgpt_site": {
+        "label": "Research overview",
+        "url": "https://fcri-research-expansion.davidalexcarmel.chatgpt.site/"
+      },
+      "group": "Research & media"
     },
     {
       "title": "FAASI Core",
       "status": "Research code",
       "description": "Research code for evaluating autonomous-agent reliability.",
       "repository": "https://github.com/Davidcarmelalex/fcri-faasi-core",
-      "public_url": null
+      "public_url": null,
+      "source_metadata": {
+        "full_name": "Davidcarmelalex/fcri-faasi-core",
+        "default_branch": "main",
+        "license": "Apache-2.0",
+        "archived": false
+      },
+      "slug": "faasi",
+      "project_url": "https://mrnothing.tech/projects/faasi/",
+      "source_url": "https://mrnothing.tech/projects/faasi/source/",
+      "chatgpt_site": null,
+      "group": "Research & media"
     },
     {
       "title": "VOID//SIGNAL",
       "status": "Public source",
       "description": "Code for an experimental AI-assisted news and media pipeline.",
       "repository": "https://github.com/Davidcarmelalex/void-signal",
-      "public_url": null
+      "public_url": null,
+      "source_metadata": {
+        "full_name": "Davidcarmelalex/void-signal",
+        "default_branch": "main",
+        "license": "MIT",
+        "archived": false
+      },
+      "slug": "void-signal",
+      "project_url": "https://mrnothing.tech/projects/void-signal/",
+      "source_url": "https://mrnothing.tech/projects/void-signal/source/",
+      "chatgpt_site": null,
+      "group": "Research & media"
     },
     {
       "title": "FactLogic",
       "status": "Public source",
       "description": "An evidence-oriented fact-checking and claim evaluation project.",
       "repository": "https://github.com/Davidcarmelalex/factlogic",
-      "public_url": null
+      "public_url": null,
+      "source_metadata": {
+        "full_name": "Davidcarmelalex/factlogic",
+        "default_branch": "main",
+        "license": "MIT",
+        "archived": false
+      },
+      "slug": "factlogic",
+      "project_url": "https://mrnothing.tech/projects/factlogic/",
+      "source_url": "https://mrnothing.tech/projects/factlogic/source/",
+      "chatgpt_site": null,
+      "group": "Research & media"
     },
     {
       "title": "Nexum Labs",
       "status": "Public source",
       "description": "An education project for AI-assisted, gamified learning.",
       "repository": "https://github.com/Davidcarmelalex/nexum-labs",
-      "public_url": null
+      "public_url": null,
+      "source_metadata": {
+        "full_name": "Davidcarmelalex/nexum-labs",
+        "default_branch": "main",
+        "license": "MIT",
+        "archived": false
+      },
+      "slug": "nexum-labs",
+      "project_url": "https://mrnothing.tech/projects/nexum-labs/",
+      "source_url": "https://mrnothing.tech/projects/nexum-labs/source/",
+      "chatgpt_site": null,
+      "group": "Research & media"
     },
     {
       "title": "NRLinks",
       "status": "Public demo",
       "description": "Public sandbox for cross-border transfers. No live payments or remittance service; the deployed demo’s commit was not verified.",
       "repository": "https://github.com/Davidcarmelalex/NRLink",
-      "public_url": "https://srv2229263.hstgr.cloud/"
+      "public_url": "https://srv2229263.hstgr.cloud/",
+      "source_metadata": {
+        "full_name": "Davidcarmelalex/NRLink",
+        "default_branch": "main",
+        "license": null,
+        "archived": false
+      },
+      "slug": "nrlinks",
+      "project_url": "https://mrnothing.tech/projects/nrlinks/",
+      "source_url": "https://mrnothing.tech/projects/nrlinks/source/",
+      "chatgpt_site": {
+        "label": "Original remittance concept",
+        "url": "https://nrlink-remittance.davidalexcarmel.chatgpt.site/"
+      },
+      "group": "Finance & Web3"
     },
     {
       "title": "MR//NOTHING",
       "status": "Public source",
       "description": "The main README documents a streetwear drop project, not the token or the Linux phone OS.",
       "repository": "https://github.com/Davidcarmelalex/MrNothing",
-      "public_url": null
+      "public_url": null,
+      "source_metadata": {
+        "full_name": "Davidcarmelalex/MrNothing",
+        "default_branch": "main",
+        "license": "MIT",
+        "archived": false
+      },
+      "slug": "streetwear",
+      "project_url": "https://mrnothing.tech/projects/streetwear/",
+      "source_url": "https://mrnothing.tech/projects/streetwear/source/",
+      "chatgpt_site": null,
+      "group": "Apps & creative projects"
     },
     {
       "title": "Nothing Hustle",
       "status": "Public source",
       "description": "Project for organizing and automating freelance workflows.",
       "repository": "https://github.com/Davidcarmelalex/nothing-hustle",
-      "public_url": null
+      "public_url": null,
+      "source_metadata": {
+        "full_name": "Davidcarmelalex/nothing-hustle",
+        "default_branch": "main",
+        "license": "MIT",
+        "archived": false
+      },
+      "slug": "nothing-hustle",
+      "project_url": "https://mrnothing.tech/projects/nothing-hustle/",
+      "source_url": "https://mrnothing.tech/projects/nothing-hustle/source/",
+      "chatgpt_site": null,
+      "group": "Apps & creative projects"
     },
     {
       "title": "PartHive",
       "status": "Public source",
       "description": "A UAE automotive parts sourcing and matching project.",
       "repository": "https://github.com/Davidcarmelalex/parthive",
-      "public_url": null
+      "public_url": null,
+      "source_metadata": {
+        "full_name": "Davidcarmelalex/parthive",
+        "default_branch": "main",
+        "license": null,
+        "archived": false
+      },
+      "slug": "parthive",
+      "project_url": "https://mrnothing.tech/projects/parthive/",
+      "source_url": "https://mrnothing.tech/projects/parthive/source/",
+      "chatgpt_site": null,
+      "group": "Apps & creative projects"
     },
     {
       "title": "mSeal",
       "status": "Public source",
       "description": "A project for ephemeral messaging and privacy controls.",
       "repository": "https://github.com/Davidcarmelalex/hermeslock",
-      "public_url": null
+      "public_url": null,
+      "source_metadata": {
+        "full_name": "Davidcarmelalex/hermeslock",
+        "default_branch": "main",
+        "license": "MIT",
+        "archived": false
+      },
+      "slug": "mseal",
+      "project_url": "https://mrnothing.tech/projects/mseal/",
+      "source_url": "https://mrnothing.tech/projects/mseal/source/",
+      "chatgpt_site": null,
+      "group": "Apps & creative projects"
     },
     {
       "title": "NothingBuilt",
       "status": "Public source",
       "description": "A platform project for independent artists, distribution and protecting their work.",
       "repository": "https://github.com/Davidcarmelalex/nothingbuilt",
-      "public_url": null
+      "public_url": null,
+      "source_metadata": {
+        "full_name": "Davidcarmelalex/nothingbuilt",
+        "default_branch": "main",
+        "license": "MIT",
+        "archived": false
+      },
+      "slug": "nothingbuilt",
+      "project_url": "https://mrnothing.tech/projects/nothingbuilt/",
+      "source_url": "https://mrnothing.tech/projects/nothingbuilt/source/",
+      "chatgpt_site": null,
+      "group": "Apps & creative projects"
     },
     {
       "title": "VoltexBazar",
       "status": "Public source",
       "description": "An AI-agent marketplace project.",
       "repository": "https://github.com/Davidcarmelalex/voltexbazar",
-      "public_url": null
+      "public_url": null,
+      "source_metadata": {
+        "full_name": "Davidcarmelalex/voltexbazar",
+        "default_branch": "main",
+        "license": "MIT",
+        "archived": false
+      },
+      "slug": "voltexbazar",
+      "project_url": "https://mrnothing.tech/projects/voltexbazar/",
+      "source_url": "https://mrnothing.tech/projects/voltexbazar/source/",
+      "chatgpt_site": null,
+      "group": "Apps & creative projects"
     },
     {
       "title": "GiftOS Core",
       "status": "Public source",
       "description": "Open infrastructure project for digital gift-card markets.",
       "repository": "https://github.com/Davidcarmelalex/giftos-core",
-      "public_url": null
+      "public_url": null,
+      "source_metadata": {
+        "full_name": "Davidcarmelalex/giftos-core",
+        "default_branch": "main",
+        "license": "NOASSERTION",
+        "archived": false
+      },
+      "slug": "giftos",
+      "project_url": "https://mrnothing.tech/projects/giftos/",
+      "source_url": "https://mrnothing.tech/projects/giftos/source/",
+      "chatgpt_site": null,
+      "group": "Finance & Web3"
     },
     {
       "title": "Aika Companion",
       "status": "Hardware concept",
       "description": "Camera-free pocket AI companion and phone-app concept, formerly Mino. Web preview is public; hardware is not shipping.",
       "repository": null,
-      "public_url": "https://mrnothing.tech/aika/"
+      "public_url": "https://mrnothing.tech/aika/",
+      "slug": "aika",
+      "project_url": "https://mrnothing.tech/projects/aika/",
+      "source_url": "https://mrnothing.tech/projects/aika/source/",
+      "chatgpt_site": null,
+      "group": "Agents & devices"
+    },
+    {
+      "title": "MrNothing Wallet",
+      "source_metadata": {
+        "full_name": "Davidcarmelalex/MrNothing-Wallet-Preview",
+        "default_branch": "main",
+        "license": "MIT",
+        "archived": false
+      },
+      "status": "Read-only preview",
+      "description": "A multi-network portfolio viewer. This preview does not hold keys or sign transactions.",
+      "repository": "https://github.com/Davidcarmelalex/MrNothing-Wallet-Preview",
+      "public_url": "https://mrnothing.tech/token/wallet/",
+      "slug": "wallet",
+      "project_url": "https://mrnothing.tech/projects/wallet/",
+      "source_url": "https://mrnothing.tech/projects/wallet/source/",
+      "chatgpt_site": null,
+      "group": "Finance & Web3"
+    },
+    {
+      "title": "MrNothing Dispatches",
+      "source_metadata": {
+        "full_name": "Davidcarmelalex/MrNothing-Dispatches",
+        "default_branch": "master",
+        "license": "MIT",
+        "archived": false
+      },
+      "status": "Public writing",
+      "description": "Build notes and contract documentation from MrNothing Labs.",
+      "repository": "https://github.com/Davidcarmelalex/MrNothing-Dispatches",
+      "public_url": "https://mrnothing.tech/assets/journal/index.html",
+      "slug": "dispatches",
+      "project_url": "https://mrnothing.tech/projects/dispatches/",
+      "source_url": "https://mrnothing.tech/projects/dispatches/source/",
+      "chatgpt_site": null,
+      "group": "Research & media"
+    },
+    {
+      "title": "MRN Token",
+      "status": "Contract deployed",
+      "description": "Fixed-supply ERC-20 on Base. The deployed contract does not distribute revenue to holders.",
+      "repository": null,
+      "public_url": "https://mrnothing.tech/token/",
+      "slug": "mrn",
+      "project_url": "https://mrnothing.tech/projects/mrn/",
+      "source_url": "https://mrnothing.tech/projects/mrn/source/",
+      "chatgpt_site": null,
+      "group": "Finance & Web3"
+    },
+    {
+      "title": "MrNothing Connect",
+      "status": "Android preview",
+      "description": "Invite-only messaging and calling. Public Android preview; two-phone and group-call acceptance is not established.",
+      "repository": null,
+      "public_url": "https://connect.mrnothing.tech/",
+      "slug": "connect",
+      "project_url": "https://mrnothing.tech/projects/connect/",
+      "source_url": "https://mrnothing.tech/projects/connect/source/",
+      "chatgpt_site": null,
+      "group": "Apps & creative projects"
+    },
+    {
+      "title": "SoulEye",
+      "status": "Concept showcase",
+      "description": "An accessibility concept exploring more independent navigation. A showcase is not a validated assistive device.",
+      "repository": null,
+      "public_url": "https://mrnothing.tech/souleye/",
+      "slug": "souleye",
+      "project_url": "https://mrnothing.tech/projects/souleye/",
+      "source_url": "https://mrnothing.tech/projects/souleye/source/",
+      "chatgpt_site": {
+        "label": "Interactive concept",
+        "url": "https://souleye.rosyelf4096.chatgpt.site/"
+      },
+      "group": "Research & media"
     }
   ]
 }
